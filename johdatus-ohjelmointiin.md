@@ -10,15 +10,16 @@ Ohjelmassa halutaan usein tulostaa viestejä käyttäjälle. Ohjelman alussa ter
 ollaan ja mitä sillä on tarkoitus tehdä. Ohjelman sekaan tulostetaan lisää käyttöohjeita sitä mukaa, kun ohjelma etenee.
 
 ## Muuttuja
-Muuttujat ovat matematiikastakin tuttuja yksiköitä, joihin talletetaan jokin arvo. 
-Esim. muuttuja a = 1. 
-Jos tulostetaan ruudulle a nähdään luku 1. 
-Muuttujilla on erilaisia tyyppejä, vaikka niitä ei Python-kielessä suoraan näytetä. 
+Muuttujat ovat matematiikastakin tuttuja yksiköitä, joihin talletetaan jokin arvo.                
+Esim. muuttuja a = 1.            
+Jos tulostetaan ruudulle a nähdään luku 1.                
+Muuttujilla on erilaisia tyyppejä, vaikka niitä ei Python-kielessä suoraan näytetä.               
 Tyyppejä ovat esim. kokonaisluku (0,1,2,3,4...) ja totuusarvo (totta tai ei-totta)
 
 ## Ehtolause 
-Ehtolause eli IF-ELSE on suoritettava ohjelmanpätkä. 
-Tarkistetaan onko jokin ehto tosi. Jos on, suoritetaan ensimmäinen osa. Muuten suoritetaan toinen.
+Ehtolause eli IF-ELSE on suoritettava ohjelmanpätkä.            
+Tarkistetaan onko jokin ehto tosi. Jos on, suoritetaan ensimmäinen osa.          
+Muuten suoritetaan toinen.              
 
 Pseudokoodiesimerkki 1:  
 >IF (kukka on kasvi)         
