@@ -44,7 +44,7 @@ Suoritetaan ohjelmanpätkää niin kauan kuin WHILE ehto on tosi
 
 Pseudokoodiesimerkki:     
 >WHILE(taivas on sininen)          
-> ... tee jotain .... 
-> IF(myrsky tuli)      
->     taivas on musta  
->     poistu silmukasta 
+> ... tee jotain ....       
+> IF(myrsky tuli)        
+>     taivas on musta      
+> poistu silmukasta       
